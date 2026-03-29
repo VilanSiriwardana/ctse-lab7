@@ -1,0 +1,1 @@
+﻿const express = require("express"); const app = express(); const PORT = 3000; app.get("/", (req, res) => res.send("<h1>Gateway Service</h1><p>CTSE Lab 7 - it22627100</p>")); app.get("/health", (req, res) => res.json({status:"ok",student:"it22627100"})); app.listen(PORT, () => console.log("Running on port " + PORT));
